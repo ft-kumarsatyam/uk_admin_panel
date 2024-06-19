@@ -1,0 +1,20 @@
+export const VerifiedIndividualExcelHeaders = [
+    { label: 'Id', key: 'id' },
+    { label: 'Atom Id', key: 'atom_id' },
+    { label: 'First Name', key: 'first_name' },
+    { label: 'Middle Name', key: 'middle_name' },
+    { label: 'Last Name', key: 'last_name' },
+    { label: 'DOB', key: 'indivisual.dob' },
+    { label: 'Gender', key: 'indivisual.gender' },
+    { label: 'District', key: 'indivisual.ref_district.name' },
+    { label: 'Address', key: 'organization_profile.address' },
+    { label: 'Pincode', key: 'organization_profile.pincode' },
+    { label: 'Sport Name', key: 'indivisual.refsport.sport_name' },
+    { label: 'Organisation Name', key: 'organization_profile.name_of_organization' },
+    { label: 'Bank Name', key: 'indivisual.bank_name' },
+    { label: 'Bank Holder Name', key: 'indivisual.account_holder_name' },
+    { label: 'Bank Account Number', key: 'indivisual.bank_account_number' },
+    { label: 'Ifsc Code', key: 'indivisual.ifsc_code' },
+    { label: 'Branch Name', key: 'indivisual.branch_name' },
+
+];

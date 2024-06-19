@@ -1,0 +1,25 @@
+.account_badge{
+       background-color: #F4EEFD;
+    width: 150px;
+    text-align: center;
+    padding: 5px 20px;
+    border-radius: 20px;
+    color:#753FC9;
+}
+.deletaccountBoxshadow{
+
+ box-shadow: rgba(67, 71, 85, 0.27) 0px 0px 0.25em, rgba(90, 125, 188, 0.05) 0px 0.25em 1em!important;
+
+
+}
+.account_profile_img{
+    border-radius: 10px;
+}
+.delete_cancel_btn{
+    border:1px solid #4B5563;
+    /* background-color: none; */
+}
+.custom-delete-modal .modal-content {
+    width: auto;
+    margin: auto;
+}
